@@ -1,0 +1,15 @@
+
+git conf --global user.name "jayz512"
+git conf --global user.email "jjayykumar@gmail.com"
+git config --global color.ui auto
+
+jaykumar@123
+
+
+Mandaory command
+git init
+git remote add origin https://github.com/jayz512/Dj.git
+
+
+
+git pull origin main
